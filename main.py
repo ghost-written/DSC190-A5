@@ -1,6 +1,12 @@
-def main():
-    print("Hello from dsc190-a5!")
+import os
+import sys
+import json
 
+x=1+1
+y = undefined_var
+print(x,y)
 
-if __name__ == "__main__":
-    main()
+try:
+   pass
+except:
+   pass
